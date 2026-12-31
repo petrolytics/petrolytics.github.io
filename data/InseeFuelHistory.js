@@ -275,5 +275,6 @@
 //   InseeFuelHistory.2026-12-28.js
 //   InseeFuelHistory.2026-12-29.js
 //   InseeFuelHistory.2026-12-30.js
+//   InseeFuelHistory.2026-12-31.js
 
-export { FUEL_PRICE_HISTORY } from './sources/InseeFuelHistory.2026-12-30.js';
+export { FUEL_PRICE_HISTORY } from './sources/InseeFuelHistory.2026-12-31.js';
